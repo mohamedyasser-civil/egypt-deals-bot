@@ -1,3 +1,4 @@
+# schedule re-registered 2026-12-04
 name: deals
 on:
   schedule: [{cron: "*/5 * * * *"}]
